@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/ai-sales-companionapp/static/css/main.16bccb1d.css",
+    "main.js": "/ai-sales-companionapp/static/js/main.89e93fc6.js",
+    "static/js/453.dbda1208.chunk.js": "/ai-sales-companionapp/static/js/453.dbda1208.chunk.js",
+    "index.html": "/ai-sales-companionapp/index.html",
+    "main.16bccb1d.css.map": "/ai-sales-companionapp/static/css/main.16bccb1d.css.map",
+    "main.89e93fc6.js.map": "/ai-sales-companionapp/static/js/main.89e93fc6.js.map",
+    "453.dbda1208.chunk.js.map": "/ai-sales-companionapp/static/js/453.dbda1208.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.16bccb1d.css",
+    "static/js/main.89e93fc6.js"
+  ]
+}
